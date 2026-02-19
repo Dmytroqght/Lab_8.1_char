@@ -1,0 +1,24 @@
+﻿  UnitTest.cpp
+D:\Student\Lab_8.1_char\UnitTest\UnitTest.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      D:\Student\Lab_8.1_char\UnitTest\UnitTest.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+D:\Student\Lab_8.1_char\UnitTest\UnitTest.cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/UnitTest.cpp')
+      D:\Student\Lab_8.1_char\UnitTest\UnitTest.cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      D:\Student\Lab_8.1_char\UnitTest\UnitTest.cpp(2,1):
+      use of precompiled header
+  
+D:\Student\Lab_8.1_char\Lab_8.1_char.cpp(3,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest.cpp')
+      D:\Student\Lab_8.1_char\Lab_8.1_char.cpp(3,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+D:\Student\Lab_8.1_char\Lab_8.1_char.cpp(28,15): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest.cpp')
+  
+D:\Student\Lab_8.1_char\Lab_8.1_char.cpp(56,17): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest.cpp')
+  
+  UnitTest.vcxproj -> D:\Student\Lab_8.1_char\x64\Debug\UnitTest.dll

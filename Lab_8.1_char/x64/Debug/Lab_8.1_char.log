@@ -1,0 +1,4 @@
+﻿  Lab_8.1_char.cpp
+D:\Student\Lab_8.1_char\Lab_8.1_char.cpp(28,15): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+D:\Student\Lab_8.1_char\Lab_8.1_char.cpp(56,17): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  Lab_8.1_char.vcxproj -> D:\Student\Lab_8.1_char\x64\Debug\Lab_8.1_char.exe
